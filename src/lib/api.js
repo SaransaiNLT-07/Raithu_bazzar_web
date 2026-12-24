@@ -1,5 +1,5 @@
 /** Reads public data from the Django API at /api/v1. The website never writes anything. */
-export const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8000/api/v1').replace(/\/+$/, '');
+export const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8000/api/v1' || 'http://10.50.50.137:8000/api/v1').replace(/\/+$/, '');
 
 export async function get(path) {
   const res = await fetch(API_URL + path, { headers: { Accept: 'application/json' } })

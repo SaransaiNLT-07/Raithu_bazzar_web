@@ -10,7 +10,7 @@ import { loadEnv } from 'vite';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
 const env = loadEnv('production', root);
-const API = (env.VITE_API_URL || 'http://localhost:8000/api/v1').replace(/\/+$/, '');
+const API = (env.VITE_API_URL || 'http://localhost:8000/api/v1' || 'http://10.50.50.137:8000/api/v1').replace(/\/+$/, '');
 const SITE = (env.VITE_SITE_URL || '').replace(/\/+$/, '');
 
 const { render } = await import(pathToFileURL(join(root, '.ssr/entry-server.js')).href);

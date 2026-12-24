@@ -1,5 +1,5 @@
 /** Client for the Django API at /api/v1. */
-export const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8000/api/v1').replace(/\/+$/, '');
+export const API_URL = (import.meta.env.VITE_API_URL || 'http://10.50.50.137:8000/api/v1'|| "http://localhost:8000/api/v1").replace(/\/+$/, '');
 
 const TOKENS = 'rb.tokens';
 
